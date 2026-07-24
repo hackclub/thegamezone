@@ -27,7 +27,7 @@ propcache==0.4.1
 pycparser==3.0
 pyelftools==0.32
 python-dotenv==1.2.0
-setuptools==80.10.2
+setuptools==83.0.0
 six==1.17.0
 soupsieve==2.8.3
 srp==1.0.22
